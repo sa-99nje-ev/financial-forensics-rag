@@ -1,0 +1,3 @@
+
+# Preserve the official upstream evaluator byte-for-byte
+vendor/finqa_evaluate.py -text -whitespace

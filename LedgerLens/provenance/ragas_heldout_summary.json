@@ -1,0 +1,26 @@
+{
+  "finrank": {
+    "bm25": {
+      "n": 118,
+      "ragas_id_context_recall": 0.5261299435028248,
+      "ragas_id_context_precision": 0.10911016949152542
+    },
+    "snap": {
+      "n": 118,
+      "ragas_id_context_recall": 0.6560734463276836,
+      "ragas_id_context_precision": 0.1408898305084746
+    }
+  },
+  "finqa": {
+    "bm25": {
+      "n": 128,
+      "ragas_id_context_recall": 0.7680989583333333,
+      "ragas_id_context_precision": 0.23164062500000002
+    },
+    "snap": {
+      "n": 128,
+      "ragas_id_context_recall": 0.9126302083333333,
+      "ragas_id_context_precision": 0.283203125
+    }
+  }
+}

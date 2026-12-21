@@ -1,0 +1,15 @@
+{
+  "n": 128,
+  "accepted": 102,
+  "display_match_rate": 0.296875,
+  "upstream_execution_accuracy_translated": 0.609375,
+  "upstream_program_accuracy_translated": 0.171875,
+  "translated_count": 102,
+  "outcomes": {
+    "scored": 102,
+    "abstained_or_rejected": 26
+  },
+  "evaluator_revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+  "evaluator_sha256": "845cd131cab843eceff256cf6d392978cc470a7da4a80107beb56027fdca5c13",
+  "limitations": "Official upstream evaluator on a fixed 128-question subset and mechanically translated frozen expressions, not a full FinQA leaderboard submission; percent expressions normalized to ratios; no gold-driven token normalization; abstentions/errors counted incorrect."
+}

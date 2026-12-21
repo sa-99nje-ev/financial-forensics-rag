@@ -1,0 +1,21 @@
+.env
+.venv*/
+*.sqlite*
+results/
+data/
+__pycache__/
+.pytest_cache/
+
+# Temporary packages and backups
+*.zip
+*.bak
+*.tmp
+__pycache__/
+
+# Superseded development experiments
+/ledger_benchmark.py
+/ledger_benchmark_v2.py
+/ledger_dual_judge.py
+/ledger_dual_judge_final.py
+/ledger_finrank_context.py
+/ledger_finrank_synthesis.py

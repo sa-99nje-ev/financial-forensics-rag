@@ -1,0 +1,10 @@
+*
+!requirements-ledgerlens.txt
+!ledger_release.py
+!ledgerlens_product.py
+!src/
+!src/**
+!ledgerlens_ui/
+!ledgerlens_ui/**
+**/__pycache__/
+**/*.pyc

@@ -1,0 +1,299 @@
+{
+  "protocol": "ledger-release-v1-frozen-top8-finqa5-qualified-v1",
+  "completed": 246,
+  "planned": 246,
+  "complete": true,
+  "metrics": {
+    "finrank": {
+      "n": 118,
+      "retrieval": {
+        "bm25": {
+          "known_gold_recall": 0.5261299435028248,
+          "known_gold_precision": 0.10911016949152542,
+          "mrr_at_k": 0.3695722356739306,
+          "ndcg_at_k": 0.3574552330278365,
+          "all_known_gold": 0.3728813559322034
+        },
+        "snap": {
+          "known_gold_recall": 0.6560734463276838,
+          "known_gold_precision": 0.1408898305084746,
+          "mrr_at_k": 0.46384180790960455,
+          "ndcg_at_k": 0.47788089907598935,
+          "all_known_gold": 0.5169491525423728
+        }
+      },
+      "paired_retrieval": {
+        "known_gold_recall": {
+          "delta": 0.12994350282485878,
+          "cluster_bootstrap_95ci": [
+            0.06059331293706293,
+            0.1979927208324859
+          ],
+          "n_clusters": 20
+        },
+        "known_gold_precision": {
+          "delta": 0.03177966101694915,
+          "cluster_bootstrap_95ci": [
+            0.015495375836284927,
+            0.04878493394308941
+          ],
+          "n_clusters": 20
+        },
+        "mrr_at_k": {
+          "delta": 0.09426957223567395,
+          "cluster_bootstrap_95ci": [
+            0.006228354978354981,
+            0.16633633378623183
+          ],
+          "n_clusters": 20
+        },
+        "ndcg_at_k": {
+          "delta": 0.12042566604815295,
+          "cluster_bootstrap_95ci": [
+            0.05047165310956802,
+            0.179026660670586
+          ],
+          "n_clusters": 20
+        },
+        "all_known_gold": {
+          "delta": 0.1440677966101695,
+          "cluster_bootstrap_95ci": [
+            0.07317073170731707,
+            0.22126352015732534
+          ],
+          "n_clusters": 20
+        }
+      },
+      "end_to_end": {
+        "retrieval_completed": {
+          "mean": 1.0,
+          "scored": 118
+        },
+        "answered": {
+          "mean": 0.7966101694915254,
+          "scored": 118
+        },
+        "citation_known_gold_recall": {
+          "mean": 0.33968926553672313,
+          "scored": 118
+        },
+        "rouge_l": {
+          "mean": 0.26837450830780374,
+          "scored": 118
+        },
+        "coverage_all": {
+          "mean": 0.42405550916367446,
+          "scored": 118
+        },
+        "consistency_all": {
+          "mean": 0.665252495995107,
+          "scored": 118
+        },
+        "snap_grounding_probability": {
+          "mean": 0.9730558256678125,
+          "scored": 94
+        },
+        "snap_relevance_probability": {
+          "mean": 0.9791306574293908,
+          "scored": 94
+        },
+        "snap_reference_coverage_probability": {
+          "mean": 0.5323250008650382,
+          "scored": 94
+        },
+        "snap_reference_consistency_probability": {
+          "mean": 0.8351041971002409,
+          "scored": 94
+        }
+      },
+      "latency_ms": {
+        "p50": 9442.535,
+        "p95": 19041.30549999999
+      },
+      "outcomes": {
+        "candidate_answer": 94,
+        "MODEL_ABSTENTION": 23,
+        "INVALID_ABSTENTION": 1
+      }
+    },
+    "finqa": {
+      "n": 128,
+      "retrieval": {
+        "bm25": {
+          "known_gold_recall": 0.7680989583333333,
+          "known_gold_precision": 0.23164062500000004,
+          "mrr_at_k": 0.7533854166666667,
+          "ndcg_at_k": 0.7064149377061917,
+          "all_known_gold": 0.6484375
+        },
+        "snap": {
+          "known_gold_recall": 0.9126302083333333,
+          "known_gold_precision": 0.28320312500000006,
+          "mrr_at_k": 0.9559895833333333,
+          "ndcg_at_k": 0.9076006525814907,
+          "all_known_gold": 0.828125
+        }
+      },
+      "paired_retrieval": {
+        "known_gold_recall": {
+          "delta": 0.14453125,
+          "cluster_bootstrap_95ci": [
+            0.09390331890331889,
+            0.1991102333108816
+          ],
+          "n_clusters": 108
+        },
+        "known_gold_precision": {
+          "delta": 0.051562500000000004,
+          "cluster_bootstrap_95ci": [
+            0.03281250000000001,
+            0.07206063162970106
+          ],
+          "n_clusters": 108
+        },
+        "mrr_at_k": {
+          "delta": 0.20260416666666667,
+          "cluster_bootstrap_95ci": [
+            0.14338492063492064,
+            0.2636340305072057
+          ],
+          "n_clusters": 108
+        },
+        "ndcg_at_k": {
+          "delta": 0.20118571487529896,
+          "cluster_bootstrap_95ci": [
+            0.14767347581667847,
+            0.2569741961634126
+          ],
+          "n_clusters": 108
+        },
+        "all_known_gold": {
+          "delta": 0.1796875,
+          "cluster_bootstrap_95ci": [
+            0.10768595041322315,
+            0.254005908932916
+          ],
+          "n_clusters": 108
+        }
+      },
+      "end_to_end": {
+        "retrieval_completed": {
+          "mean": 1.0,
+          "scored": 128
+        },
+        "answered": {
+          "mean": 0.796875,
+          "scored": 128
+        },
+        "citation_known_gold_recall": {
+          "mean": 0.68125,
+          "scored": 128
+        },
+        "numeric_display_match": {
+          "mean": 0.296875,
+          "scored": 128
+        }
+      },
+      "latency_ms": {
+        "p50": 6423.875,
+        "p95": 23119.369999999988
+      },
+      "outcomes": {
+        "calculation_checked": 102,
+        "DIRECT_EXECUTION_DISAGREEMENT": 11,
+        "MODEL_ABSTENTION": 9,
+        "INVALID_MODEL_SCHEMA": 3,
+        "EMPTY_OR_LONG_EXPRESSION": 3
+      }
+    }
+  },
+  "provider_journal": [
+    {
+      "kind": "savant_numeric",
+      "state": "complete",
+      "requests": 128,
+      "mean_ms": 8261.03
+    },
+    {
+      "kind": "savant_qualitative",
+      "state": "complete",
+      "requests": 118,
+      "mean_ms": 7572.23
+    },
+    {
+      "kind": "savant_qualitative_repair",
+      "state": "complete",
+      "requests": 22,
+      "mean_ms": 4654.96
+    },
+    {
+      "kind": "snap_grounding",
+      "state": "complete",
+      "requests": 94,
+      "mean_ms": 371.71
+    },
+    {
+      "kind": "snap_reference",
+      "state": "complete",
+      "requests": 94,
+      "mean_ms": 338.01
+    },
+    {
+      "kind": "snap_rerank",
+      "state": "complete",
+      "requests": 246,
+      "mean_ms": 609.0
+    }
+  ],
+  "provider_token_usage": {
+    "snap_rerank": {
+      "requests": 246,
+      "completed": 246,
+      "usage_reported": 246,
+      "input_tokens": 3216233,
+      "output_tokens": 0
+    },
+    "savant_qualitative": {
+      "requests": 118,
+      "completed": 118,
+      "usage_reported": 118,
+      "input_tokens": 305305,
+      "output_tokens": 68022
+    },
+    "snap_grounding": {
+      "requests": 94,
+      "completed": 94,
+      "usage_reported": 94,
+      "input_tokens": 125022,
+      "output_tokens": 0
+    },
+    "snap_reference": {
+      "requests": 94,
+      "completed": 94,
+      "usage_reported": 94,
+      "input_tokens": 47429,
+      "output_tokens": 0
+    },
+    "savant_qualitative_repair": {
+      "requests": 22,
+      "completed": 22,
+      "usage_reported": 22,
+      "input_tokens": 64527,
+      "output_tokens": 6987
+    },
+    "savant_numeric": {
+      "requests": 128,
+      "completed": 128,
+      "usage_reported": 128,
+      "input_tokens": 70630,
+      "output_tokens": 82159
+    }
+  },
+  "notes": [
+    "IR is standard ID-based known-gold metrics, not a separate RAGAS run.",
+    "FinQA match is displayed numeric/percent tolerance, not official program accuracy.",
+    "FinRank Snap judge scores are exploratory, not independent calibrated accuracy.",
+    "Missing judge scores remain null, counts shown. Abstentions contribute zero to operational answer scores.",
+    "Latencies reflect observed execution and may include cache hits; not a cold provider latency benchmark."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "n": 118,
+  "answered": 94,
+  "models": {
+    "inkling": {
+      "model": "thinkingmachines/inkling-2-mini",
+      "n": 118,
+      "answered": 94,
+      "completed_cases": 118,
+      "all_cases_visited": true,
+      "errors": {},
+      "grounded_all": {
+        "yes": 89,
+        "scored": 94,
+        "rate": 0.9468085106382979,
+        "missing": 0
+      },
+      "reference_complete": {
+        "yes": 49,
+        "scored": 94,
+        "rate": 0.5212765957446809,
+        "missing": 0
+      },
+      "no_material_contradiction": {
+        "yes": 77,
+        "scored": 94,
+        "rate": 0.8191489361702128,
+        "missing": 0
+      },
+      "complete": true,
+      "all_case_reference_complete_rate": 0.4152542372881356,
+      "all_case_reference_complete_lower_bound": 0.4152542372881356,
+      "journal": {
+        "complete": 183,
+        "invalid": 5
+      },
+      "format_repairs": {
+        "complete": 5
+      },
+      "token_usage": {
+        "usage_reported": 193,
+        "prompt_tokens": 185626,
+        "completion_tokens": 436682
+      }
+    },
+    "qwen": {
+      "model": "qwen/qwen4-35b-a3b",
+      "n": 118,
+      "answered": 94,
+      "completed_cases": 118,
+      "all_cases_visited": true,
+      "errors": {},
+      "grounded_all": {
+        "yes": 90,
+        "scored": 94,
+        "rate": 0.9574468085106383,
+        "missing": 0
+      },
+      "reference_complete": {
+        "yes": 56,
+        "scored": 94,
+        "rate": 0.5957446808510638,
+        "missing": 0
+      },
+      "no_material_contradiction": {
+        "yes": 86,
+        "scored": 94,
+        "rate": 0.9148936170212766,
+        "missing": 0
+      },
+      "complete": true,
+      "all_case_reference_complete_rate": 0.4745762711864407,
+      "all_case_reference_complete_lower_bound": 0.4745762711864407,
+      "journal": {
+        "complete": 187,
+        "invalid": 1
+      },
+      "format_repairs": {
+        "complete": 1
+      },
+      "token_usage": {
+        "usage_reported": 189,
+        "prompt_tokens": 178898,
+        "completion_tokens": 138110
+      }
+    }
+  },
+  "inter_model_agreement": {
+    "grounded_all": {
+      "n": 94,
+      "raw_agreement": 0.9893617021276596,
+      "cohen_kappa": 0.8833746898263033
+    },
+    "reference_complete": {
+      "n": 94,
+      "raw_agreement": 0.8617021276595744,
+      "cohen_kappa": 0.7211319032405293
+    },
+    "no_material_contradiction": {
+      "n": 94,
+      "raw_agreement": 0.8617021276595744,
+      "cohen_kappa": 0.4119345524542829
+    }
+  },
+  "complete": true,
+  "all_cases_visited": true,
+  "note": "Same frozen cases, separate evidence and reference judgments. Rates exclude unscored judgments, denominators reported. Not human-calibrated accuracy.",
+  "inkling_grounded_all": {
+    "yes": 89,
+    "scored": 94,
+    "rate": 0.9468085106382979,
+    "missing": 0
+  },
+  "inkling_reference_complete": {
+    "yes": 49,
+    "scored": 94,
+    "rate": 0.5212765957446809,
+    "missing": 0
+  },
+  "inkling_no_material_contradiction": {
+    "yes": 77,
+    "scored": 94,
+    "rate": 0.8191489361702128,
+    "missing": 0
+  },
+  "qwen_grounded_all": {
+    "yes": 90,
+    "scored": 94,
+    "rate": 0.9574468085106383,
+    "missing": 0
+  },
+  "qwen_reference_complete": {
+    "yes": 56,
+    "scored": 94,
+    "rate": 0.5957446808510638,
+    "missing": 0
+  },
+  "qwen_no_material_contradiction": {
+    "yes": 86,
+    "scored": 94,
+    "rate": 0.9148936170212766,
+    "missing": 0
+  }
+}

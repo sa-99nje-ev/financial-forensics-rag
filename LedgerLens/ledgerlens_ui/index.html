@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerLens | Financial Evidence Intelligence</title><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/app.js"></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/"><span class="brandmark">L</span><span>LedgerLens<small>Financial evidence intelligence</small></span></a>
+  <nav aria-label="Workspace"><button class="nav active" data-view="research">Research workspace</button><button class="nav" data-view="benchmarks">Evaluation</button><button class="nav" data-view="operations">Operations</button></nav>
+  <div class="sidebottom"><div class="statusline"><span class="dot" id="readyDot"></span><span id="connection">Connecting…</span></div><a href="/docs" target="_blank" rel="noopener">API documentation ↗</a><span>Local research workspace</span></div>
+</aside>
+<main>
+<header class="top"><div><div class="eyebrow">LEDGERLENS / WORKSPACE</div><h1 id="heading">Research workspace</h1></div><div id="corpusStatus" class="corpus-label">Loading corpus…</div></header>
+<section id="research" class="view">
+  <div class="stats" id="corpusStats" aria-live="polite"></div>
+  <div class="workspace">
+    <section class="panel controls"><h2>Investigate evidence</h2>
+      <form id="researchForm">
+        <label for="dataset">Collection</label><select id="dataset"><option value="finrank">FinRank — filings</option><option value="finqa">FinQA — report excerpts</option></select>
+        <label for="filter">Find a company or report</label><input id="filter" placeholder="Filter source scopes" maxlength="500" autocomplete="off">
+        <label for="scope">Source scope</label><select id="scope" required></select>
+        <div class="pager"><button type="button" class="quiet" id="prevScope">Previous</button><span id="scopePage"></span><button type="button" class="quiet" id="nextScope">Next</button></div>
+        <label for="example">Published development questions</label><select id="example"><option value="">Write your own question</option></select>
+        <div class="pager"><button type="button" class="quiet" id="prevQuestion">Previous</button><span id="questionPage"></span><button type="button" class="quiet" id="nextQuestion">Next</button></div>
+        <label for="question">Research question</label><textarea id="question" rows="4" minlength="3" maxlength="1000" required placeholder="Ask about the selected source"></textarea>
+        <label for="mode">Workflow</label><select id="mode"><option value="search">Evidence search · local only</option><option value="answer">Research answer · hosted</option><option value="brief">Claim-linked brief · hosted</option></select>
+        <label class="check"><input type="checkbox" id="compare">Compare two source scopes</label>
+        <div id="secondWrap" hidden><label for="scope2">Second source scope</label><select id="scope2"></select><small>Use the source filter and page controls to find another scope.</small></div>
+        <label class="check"><input type="checkbox" id="consent">I authorize sending the selected source excerpts to the configured provider.</label>
+        <p id="providerNotice" class="muted"></p>
+        <button type="submit" id="submit" class="primary">Search evidence</button>
+      </form>
+    </section>
+    <section class="results-panel" aria-live="polite"><div class="result-head"><h2>Findings</h2><button id="export" class="quiet" disabled>Export JSON</button></div><div id="result"><div class="empty"><h3>Start with a source</h3><p>Choose a published question or enter your own, then retrieve the supporting passages. Local search requires no API credits.</p></div></div></section>
+  </div>
+</section>
+<section id="benchmarks" class="view" hidden><div class="section-head"><p>Saved, frozen held-out evaluation. No regeneration required.</p><button class="quiet" id="refreshBench">Refresh</button></div><div id="benchContent"></div></section>
+<section id="operations" class="view" hidden><div class="section-head"><p>Local request timings, provider journal and reported token consumption.</p><button class="quiet" id="refreshOps">Refresh</button></div><div id="opsContent"></div></section>
+</main>
+<dialog id="sourceDialog"><div class="dialoghead"><h2>Original source passage</h2><button id="closeSource" class="quiet">Close</button></div><div id="sourceBody"></div></dialog>
+</body></html>

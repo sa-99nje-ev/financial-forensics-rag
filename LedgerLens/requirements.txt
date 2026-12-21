@@ -1,0 +1,11 @@
+qdrant-client==1.16.2
+groq>=0.13,<2
+sentence-transformers>=6.2,<7
+torch>=2
+numpy>=1.26
+faiss-cpu>=1.8
+pydantic>=2,<3
+python-dotenv>=1
+pytest>=8
+rank-bm25>=0.2.2,<0.3
+scikit-learn>=1.4,<2

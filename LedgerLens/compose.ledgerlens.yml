@@ -1,0 +1,22 @@
+services:
+  ledgerlens:
+    build:
+      context: .
+      dockerfile: Dockerfile.ledgerlens
+    env_file:
+      - .env
+    environment:
+      LEDGERLENS_RUNTIME: /app/runtime
+      FINFORENSICS_ENV_FILE: ""
+      FINFORENSICS_MODEL_CACHE: ""
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./data:/app/data:ro
+      - ./results:/app/results:ro
+      - ledgerlens_runtime:/app/runtime
+    security_opt:
+      - no-new-privileges:true
+    restart: "no"
+volumes:
+  ledgerlens_runtime:
