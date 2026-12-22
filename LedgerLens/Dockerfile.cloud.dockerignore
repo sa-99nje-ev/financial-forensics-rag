@@ -1,0 +1,14 @@
+**
+!requirements-ledgerlens.txt
+!requirements-cloud.txt
+!ledger_release.py
+!ledgerlens_product.py
+!src/
+!src/**
+!ledgerlens_ui/
+!ledgerlens_ui/**
+!cloud/
+!cloud/real_cloud.py
+!cloud/hosted_api.py
+**/__pycache__/
+**/.env
